@@ -1,4 +1,4 @@
-While an excellent source of information, the main Kali Linux page (https://docs.kali.org) can sometimes be stale information.
+While an excellent source of information, the main Kali Linux page (https://docs.kali.org) can sometimes contain stale information.
 At the time of writing, the documentation for rolling repositories (https://docs.kali.org/general-use/kali-linux-sources-list-repositories) has not been updated to reflect the 2019 update of Kali. 
 
 By default, the sources.list file will look like this:
